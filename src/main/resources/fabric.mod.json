@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "buddybot",
+  "version": "${version}",
+  "name": "BuddyBot",
+  "description": "A Gemini Live voice companion that helps you, takes orders and roasts back.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.buddybot.BuddyMod"],
+    "client": ["dev.buddybot.client.BuddyClient"],
+    "voicechat": ["dev.buddybot.voice.BuddyVoice"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}
